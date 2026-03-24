@@ -54,6 +54,7 @@ That's tui-mindmap. The missing visualization layer for terminal-first workflows
 - Dynamically structure the tree based on the information being visualized
 - Avoid going too deep unless the topic genuinely requires it
 
+### Why it's great
 - **Unlimited depth** — Go as deep as your thinking requires
 - **Zero dependencies** — Pure Python, runs anywhere
 - **LLM-optimized** — Built for AI agents to generate trees dynamically
@@ -62,8 +63,7 @@ That's tui-mindmap. The missing visualization layer for terminal-first workflows
 ## Get started
 
 ```bash
-git clone https://github.com/yourusername/tui-mindmap.git
-cd tui-mindmap
+npx skills add webboty/tui-mindmap
 python3 scripts/render_mindmap.py --demo
 ```
 
@@ -82,20 +82,16 @@ Once you see your ideas as trees, you'll never go back to bullets.
 
 ## Installation
 
+### Via npx (recommended)
 ```bash
-pip install tui-mindmap
-# or
-python3 -m pip install tui-mindmap
+npx skills add webboty/tui-mindmap
 ```
 
-## Quick Start
-
+### Manual
 ```bash
-# Run the demo
+git clone https://github.com/webboty/tui-mindmap.git
+cd tui-mindmap
 python3 scripts/render_mindmap.py --demo
-
-# From a file
-python3 scripts/render_mindmap.py my-mindmap.txt
 ```
 
 ## Python API
